@@ -224,7 +224,7 @@ initJob:
     image:
       registry: docker.io
       repository: amazon/aws-cli
-      tag: 2.42.6@sha256:c7a60ac0fef85519ad0c0a29aa7e7a50d6c80e52671139e0a75eb54e91f9e0dc
+      tag: 2.43.0@sha256:6e08ed820312fb8d9046b999a92a20c542def4c7731db8117f79537795d4020c
   # @ignored
   wait4x:
     image:
