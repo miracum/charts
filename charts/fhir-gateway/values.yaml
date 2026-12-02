@@ -10,7 +10,7 @@ replicaCount: 1
 image:
   registry: ghcr.io
   repository: miracum/fhir-gateway
-  tag: v6.1.9@sha256:dfc5e51ff76694e310529a5975404a3293411b9660abfe4a29a0d22f6487a2ad
+  tag: v6.1.11@sha256:ea3f26bebafa37b66e8c36cedceae89cc9ea1c3dc775aebac03e4c5e15880948
   pullPolicy: IfNotPresent
 
 # -- image pull secrets for the pod
