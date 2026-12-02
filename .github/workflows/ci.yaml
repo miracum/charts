@@ -16,7 +16,7 @@ jobs:
   chart-lint:
     name: Lint Charts
     runs-on: ubuntu-24.04
-    container: ghcr.io/chgl/kube-powertools:v2.7.2@sha256:316230172a1ef02a94c29c711d928a3a03fa58e1c97670bfa51c48fef756f29a
+    container: ghcr.io/chgl/kube-powertools:v2.7.3@sha256:e028cbb32451abf1c3f2d5b58603a731dc29d9ffe2af68c1ac429e3ac6fd3334
     steps:
       - name: Harden Runner
         uses: step-security/harden-runner@46b06cea07f9e64621fdf066ba77ac6915163d43 # v2.22.3
