@@ -274,7 +274,7 @@ rock:
   image:
     registry: docker.io
     repository: datashield/rock-base
-    tag: 6.3.5@sha256:f95ee8498bc4a991f378210193eeab18e87eb73eb5acd71e11934ee986171130
+    tag: 6.3.5@sha256:1097bae080388b5b6197de9cecd69f1c939d7e6593e4939a5232dd049b03fa54
     pullPolicy: IfNotPresent
 
   # Note: the rock pods are stateless. R packages come from the container image and the root filesystem is read-only,
