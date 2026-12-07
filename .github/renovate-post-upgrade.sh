@@ -27,4 +27,4 @@ depName=$(echo "$depName" | tr ' ' '\n' | sort -u | xargs)
 
 echo "Changed dep name is: $depName to $newVersion"
 
-docker run --rm -v "${PWD}:/root/workspace" ghcr.io/chgl/kube-powertools:v2.7.4@sha256:08491153cdc654a5f13589bb62a82d399a983a4983ae4a9215c4b3c91a9fba9e /root/workspace/.github/renovate-bump-version.sh "${depName}" "${newVersion}"
+docker run --rm -v "${PWD}:/root/workspace" ghcr.io/chgl/kube-powertools:v2.7.5@sha256:9c558568fb358e8ef792b0570f941cdda0fbb889d9170c00898b904b27a2c037 /root/workspace/.github/renovate-bump-version.sh "${depName}" "${newVersion}"
