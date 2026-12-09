@@ -17,7 +17,7 @@ dependencies:
     version: 0.2.0
 deprecated: false
 kubeVersion: ">= 1.23.0-0"
-version: 0.1.0
+version: 0.1.1
 # renovate: datasource=docker depName=docker.io/cloudlena/s3manager
 appVersion: "v0.13.0"
 annotations:
@@ -30,5 +30,5 @@ annotations:
   artifacthub.io/changes: |-
     # When using the list of objects option the valid supported kinds are
     # added, changed, deprecated, removed, fixed and security.
-    - kind: added
-      description: "Initial release of the S3 Manager chart"
+    - kind: changed
+      description: "Updated docker.io/curlimages/curl to 8.24.0"
