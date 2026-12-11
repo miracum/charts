@@ -15,7 +15,7 @@ concurrency:
 jobs:
   chart-lint:
     name: Lint Charts
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     container: ghcr.io/chgl/kube-powertools:v2.7.6@sha256:a261d4213c8f0f5966477a32b05e740b4720f7452f9706303b1d4fa5a8afcb39
     steps:
       - name: Harden Runner
@@ -85,7 +85,7 @@ jobs:
 
   test:
     name: Test Charts
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     needs:
       - chart-lint
     strategy:
@@ -233,7 +233,7 @@ jobs:
       - chart-lint
       - test
       - lint
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - name: Fail if any required job failed or was cancelled
         env:
