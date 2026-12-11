@@ -22,7 +22,7 @@ dependencies:
 kubeVersion: ">= 1.23.0-0"
 version: 12.0.53
 # renovate: datasource=docker depName=ghcr.io/miracum/fhir-gateway extractVersion=^v(?<version>.+)$
-appVersion: "6.1.9"
+appVersion: "6.1.11"
 annotations:
   artifacthub.io/license: Apache-2.0
   artifacthub.io/containsSecurityUpdates: "false"
