@@ -9,7 +9,7 @@ maintainers:
   - name: miracum
 dependencies:
   - name: postgres
-    version: 0.21.2
+    version: 0.24.0
     repository: oci://registry-1.docker.io/cloudpirates
     condition: postgres.enabled
   - name: fhir-pseudonymizer
@@ -20,7 +20,7 @@ dependencies:
     repository: oci://ghcr.io/miracum/charts
     version: 0.2.0
 kubeVersion: ">= 1.23.0-0"
-version: 12.0.55
+version: 12.0.56
 # renovate: datasource=docker depName=ghcr.io/miracum/fhir-gateway extractVersion=^v(?<version>.+)$
 appVersion: "6.1.12"
 annotations:
@@ -33,7 +33,5 @@ annotations:
   artifacthub.io/changes: |-
     # When using the list of objects option the valid supported kinds are
     # added, changed, deprecated, removed, fixed and security.
-    - kind: fixed
-      description: "Set a restrictive pod security context for the fhir-pseudonymizer subchart"
-    - kind: fixed
-      description: "Set the RuntimeDefault seccomp profile for the postgres container"
+    - kind: changed
+      description: "Updated postgres to 0.24.0"
