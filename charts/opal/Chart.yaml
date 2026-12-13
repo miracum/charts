@@ -22,7 +22,7 @@ dependencies:
     repository: oci://ghcr.io/miracum/charts
     version: 0.2.0
 kubeVersion: ">= 1.23.0-0"
-version: 0.4.7
+version: 0.4.8
 # renovate: datasource=docker depName=docker.io/obiba/opal
 appVersion: "6.3.2"
 annotations:
@@ -37,5 +37,5 @@ annotations:
   artifacthub.io/changes: |-
     # When using the list of objects option the valid supported kinds are
     # added, changed, deprecated, removed, fixed and security.
-    - kind: changed
-      description: "Updated docker.io/obiba/opal to 6.3.2"
+    - kind: fixed
+      description: "Set the RuntimeDefault seccomp profile for the postgres container"

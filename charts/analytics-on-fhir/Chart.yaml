@@ -29,7 +29,7 @@ dependencies:
     #   version: 0.15.0
 deprecated: false
 kubeVersion: ">= 1.19.0"
-version: 0.2.42
+version: 0.2.43
 annotations:
   artifacthub.io/license: Apache-2.0
   artifacthub.io/containsSecurityUpdates: "false"
@@ -40,5 +40,5 @@ annotations:
   artifacthub.io/changes: |-
     # When using the list of objects option the valid supported kinds are
     # added, changed, deprecated, removed, fixed and security.
-    - kind: changed
-      description: "Updated docker.io/amazon/aws-cli to 2.43.7"
+    - kind: fixed
+      description: "Set the RuntimeDefault seccomp profile for the hive-metastore postgres and the minio containers"

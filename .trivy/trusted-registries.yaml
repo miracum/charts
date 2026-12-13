@@ -1,0 +1,6 @@
+# data for Trivy's KSV-0125 "Restrict container images to trusted registries" check.
+# replaces Trivy's default list (Azure, ECR, and GCR only). Passed via `--config-data`.
+ksv0125:
+  trusted_registries:
+    - docker.io
+    - ghcr.io
