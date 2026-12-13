@@ -4,9 +4,9 @@ dependencies:
   version: 0.24.0
 - name: fhir-pseudonymizer
   repository: oci://ghcr.io/miracum/charts
-  version: 0.10.27
+  version: 1.0.1
 - name: common
   repository: oci://ghcr.io/miracum/charts
   version: 0.2.0
-digest: sha256:487b52205c5d41fd64832b2fa69bac7aeaabce9461af993bb1dfd8981eef03cb
-generated: "2026-12-13T13:04:41.908944728Z"
+digest: sha256:f087de17c39c1bf796d6be944f6ace93f88dbca59887f11cb7f852cc79d4b43f
+generated: "2026-12-13T18:56:04.058382291Z"
