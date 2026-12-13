@@ -35,15 +35,15 @@ while IFS='|' read -r package_file dep_name update_type new_version new_digest; 
   chart="${BASH_REMATCH[1]}"
 
   case "${update_type}" in
-    lockFileMaintenance)
-      description="Refreshed chart dependency lock file"
-      ;;
-    digest | pinDigest)
-      description="Updated ${dep_name} digest to ${new_digest}"
-      ;;
-    *)
-      description="Updated ${dep_name} to ${new_version:-${new_digest}}"
-      ;;
+  lockFileMaintenance)
+    description="Refreshed chart dependency lock file"
+    ;;
+  digest | pinDigest)
+    description="Updated ${dep_name} digest to ${new_digest}"
+    ;;
+  *)
+    description="Updated ${dep_name} to ${new_version:-${new_digest}}"
+    ;;
   esac
 
   if [[ -z "${chart_changes[${chart}]+set}" ]]; then

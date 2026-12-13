@@ -35,6 +35,7 @@ FILEIO_REPORTER: false
 REPOSITORY_TRIVY_ARGUMENTS:
   - "--severity=MEDIUM,HIGH,CRITICAL"
   - "--skip-dirs=hack/"
+  - "--config-data=.trivy/"
 
 YAML_YAMLLINT_CONFIG_FILE: .yamllint.yaml
 
