@@ -7,9 +7,9 @@ dependencies:
   version: 0.10.20
 - name: hive-metastore
   repository: oci://ghcr.io/miracum/charts
-  version: 0.6.7
+  version: 0.6.8
 - name: trino
   repository: https://trinodb.github.io/charts
   version: 1.45.0
-digest: sha256:0b0b5b993bc504cf65c0f39d18c6026e8be3464e5e0c073dd3873c59d832ed55
-generated: "2026-12-13T13:04:29.760113263Z"
+digest: sha256:8dfcf475cfc67ecb04f08d256a4bba55a348297cdf59dbb2e6963484e0b22683
+generated: "2026-12-13T13:15:50.622987445Z"
