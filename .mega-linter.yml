@@ -25,7 +25,7 @@ DISABLE_LINTERS:
 # vendor all chart dependencies before linting: Trivy renders each chart together with
 # its subcharts and silently skips any chart whose dependencies are missing.
 PRE_COMMANDS:
-  - command: find charts/ -mindepth 1 -maxdepth 1 -type d -exec helm dependency build {} \;
+  - command: find charts/ -mindepth 1 -maxdepth 1 -type d -exec helm dependency update {} \;
     cwd: workspace
     continue_if_failed: false
 
