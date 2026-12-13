@@ -16,7 +16,7 @@ dependencies:
     repository: oci://ghcr.io/miracum/charts
     version: 0.2.0
 kubeVersion: ">= 1.23.0-0"
-version: 0.6.7
+version: 0.6.8
 annotations:
   artifacthub.io/license: Apache-2.0
   artifacthub.io/containsSecurityUpdates: "false"
@@ -29,5 +29,5 @@ annotations:
   artifacthub.io/changes: |-
     # When using the list of objects option the valid supported kinds are
     # added, changed, deprecated, removed, fixed and security.
-    - kind: changed
-      description: "Updated ghcr.io/miracum/util-images/hive-metastore to v1.4.5"
+    - kind: fixed
+      description: "Set the RuntimeDefault seccomp profile for the postgres container"

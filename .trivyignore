@@ -1,1 +1,3 @@
 AVD-KSV-0014
+# untrusted registry: images are pinned by digest and verified via the policies chart
+AVD-KSV-0125

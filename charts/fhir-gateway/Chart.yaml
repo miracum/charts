@@ -35,3 +35,5 @@ annotations:
     # added, changed, deprecated, removed, fixed and security.
     - kind: fixed
       description: "Set a restrictive pod security context for the fhir-pseudonymizer subchart"
+    - kind: fixed
+      description: "Set the RuntimeDefault seccomp profile for the postgres container"

@@ -240,6 +240,11 @@ postgres:
   # -- enabled the included Postgres DB
   # see <https://github.com/CloudPirates-io/helm-charts/tree/main/charts/postgres> for configuration options
   enabled: true
+  # @ignored
+  containerSecurityContext:
+    # required to run in namespaces enforcing the `restricted` Pod Security Standard
+    seccompProfile:
+      type: RuntimeDefault
   auth:
     # -- name of the database to create
     database: "fhir_gateway"

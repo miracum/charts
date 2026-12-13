@@ -4,6 +4,11 @@ pathling-server:
   minio:
     defaultBucket: fhir
     # @ignored
+    containerSecurityContext:
+      # required to run in namespaces enforcing the `restricted` Pod Security Standard
+      seccompProfile:
+        type: RuntimeDefault
+    # @ignored
     resources:
       limits:
         cpu: 1000m
@@ -63,6 +68,11 @@ pathling-server:
 hive-metastore:
   postgres:
     nameOverride: "hive-metastore-postgres"
+    # @ignored
+    containerSecurityContext:
+      # required to run in namespaces enforcing the `restricted` Pod Security Standard
+      seccompProfile:
+        type: RuntimeDefault
 
   hiveSiteXmlTemplate: |
     <?xml version="1.0"?>
