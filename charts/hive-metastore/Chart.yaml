@@ -9,14 +9,14 @@ maintainers:
   - name: miracum
 dependencies:
   - name: postgres
-    version: 0.21.2
+    version: 0.24.0
     repository: oci://registry-1.docker.io/cloudpirates
     condition: postgres.enabled
   - name: common
     repository: oci://ghcr.io/miracum/charts
     version: 0.2.0
 kubeVersion: ">= 1.23.0-0"
-version: 0.6.8
+version: 0.7.0
 annotations:
   artifacthub.io/license: Apache-2.0
   artifacthub.io/containsSecurityUpdates: "false"
@@ -29,5 +29,9 @@ annotations:
   artifacthub.io/changes: |-
     # When using the list of objects option the valid supported kinds are
     # added, changed, deprecated, removed, fixed and security.
+    - kind: changed
+      description: "Updated postgres to 0.24.0"
+    - kind: changed
+      description: "BREAKING: the included PostgreSQL is now version 19. Its data directory moves from `/var/lib/postgresql/18/docker` to `/var/lib/postgresql/19/docker` on the same volume, so an existing PostgreSQL 18 database is not migrated and a new, empty one is created. Back up the database (e.g. with `pg_dump`) before upgrading and restore it afterwards."
     - kind: fixed
-      description: "Set the RuntimeDefault seccomp profile for the postgres container"
+      description: "remove the `standard_conforming_strings` and `escape_string_warning` settings, which PostgreSQL 19 rejects, from Hive's schema init scripts before running them"
