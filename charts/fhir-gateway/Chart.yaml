@@ -20,7 +20,7 @@ dependencies:
     repository: oci://ghcr.io/miracum/charts
     version: 0.2.0
 kubeVersion: ">= 1.23.0-0"
-version: 12.0.56
+version: 13.0.0
 # renovate: datasource=docker depName=ghcr.io/miracum/fhir-gateway extractVersion=^v(?<version>.+)$
 appVersion: "6.1.12"
 annotations:
@@ -35,3 +35,5 @@ annotations:
     # added, changed, deprecated, removed, fixed and security.
     - kind: changed
       description: "Updated postgres to 0.24.0"
+    - kind: changed
+      description: "BREAKING: the included PostgreSQL is now version 19. Its data directory moves from `/var/lib/postgresql/18/docker` to `/var/lib/postgresql/19/docker` on the same volume, so an existing PostgreSQL 18 database is not migrated and a new, empty one is created. Back up the database (e.g. with `pg_dump`) before upgrading and restore it afterwards."
