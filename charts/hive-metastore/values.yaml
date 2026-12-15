@@ -6,7 +6,7 @@ replicaCount: 1
 image:
   registry: ghcr.io
   repository: miracum/util-images/hive-metastore
-  tag: v1.4.5@sha256:b92d2b0127c1c7d1acfe1a50dfa77f91802c14999dc43053c71c9045b4812d98
+  tag: v1.4.6@sha256:aa07091d71c4e8cffa6a91de900d247ca99036bdacb5931b38ee33cde24f3c2b
   # This sets the pull policy for images.
   pullPolicy: IfNotPresent
 
