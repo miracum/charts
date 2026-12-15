@@ -79,7 +79,7 @@ helm repo update
 1. Mount the folder in the [kube-powertools](https://github.com/chgl/kube-powertools) container to easily run linters and checks
 
    ```sh
-   docker run --rm -it -v $PWD:/root/workspace ghcr.io/chgl/kube-powertools:v2.7.7@sha256:b5cc34043fe5beb447637d2782a334b094409e4dbba4e89d4bb02588588d3b1d
+   docker run --rm -it -v $PWD:/root/workspace ghcr.io/chgl/kube-powertools:v2.7.8@sha256:8dcd6d03888b048601e8ce885d0646aebb183631a4a1f605b1488e18186144b7
    ```
 
 1. Run chart-testing and the `chart-powerlint.sh` script to lint the chart
@@ -104,7 +104,7 @@ helm repo update
 1. (Optional) View the results of the [polaris audit check](https://github.com/FairwindsOps/polaris) in your browser
 
    ```sh
-   $ docker run --rm -it -p 9090:8080 -v $PWD:/root/workspace ghcr.io/chgl/kube-powertools:v2.7.7@sha256:b5cc34043fe5beb447637d2782a334b094409e4dbba4e89d4bb02588588d3b1d
+   $ docker run --rm -it -p 9090:8080 -v $PWD:/root/workspace ghcr.io/chgl/kube-powertools:v2.7.8@sha256:8dcd6d03888b048601e8ce885d0646aebb183631a4a1f605b1488e18186144b7
    bash-5.0: helm template charts/fhir-gateway/ | polaris dashboard --config .polaris.yaml --audit-path -
    ```
 
