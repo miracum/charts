@@ -5,7 +5,7 @@ replicaCount: 1
 image:
   registry: ghcr.io
   repository: samply/blaze
-  tag: 1.14.0@sha256:fdfc93c77458b26dbfbc2cdc2cef60e285ae3870253c6aa62b783999f15c7200
+  tag: 1.14.1@sha256:44da6bd39495182008471ddd9b8d540502753ac704c4d0f363cd5051eda662f2
   pullPolicy: IfNotPresent
 
 # -- set the server base URL. Evaluated as a template. Equivalent to setting the `BASE_URL` environment variable.
@@ -42,7 +42,7 @@ frontend:
   image:
     registry: ghcr.io
     repository: samply/blaze-frontend
-    tag: 1.14.0@sha256:a258abc2541bd012b27004af1ecbd57ac84c1dfb02a25926d628aee56a581b9c
+    tag: 1.14.1@sha256:6d1876f0a6ad665dfda47283a5e14fc14a69f3a06b702185647ee34301e574d9
     pullPolicy: IfNotPresent
   imagePullSecrets: []
   readinessProbe:
