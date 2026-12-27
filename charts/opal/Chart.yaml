@@ -22,7 +22,7 @@ dependencies:
     repository: oci://ghcr.io/miracum/charts
     version: 0.2.0
 kubeVersion: ">= 1.23.0-0"
-version: 0.5.1
+version: 0.5.2
 # renovate: datasource=docker depName=docker.io/obiba/opal
 appVersion: "6.3.2"
 annotations:
@@ -38,4 +38,4 @@ annotations:
     # When using the list of objects option the valid supported kinds are
     # added, changed, deprecated, removed, fixed and security.
     - kind: changed
-      description: "Updated docker.io/library/postgres to 19.0"
+      description: "Updated docker.io/obiba/opal digest to sha256:e1619aa842367933c712cd5064603db762f67be066d70ab3968761d65affbff1"
