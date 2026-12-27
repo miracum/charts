@@ -12,7 +12,7 @@ opal:
   image:
     registry: docker.io
     repository: obiba/opal
-    tag: 6.3.2@sha256:90faeb73ded96e82f238bcc4becd96e3968565704987b70a457d0c5fcd1622dc
+    tag: 6.3.2@sha256:e1619aa842367933c712cd5064603db762f67be066d70ab3968761d65affbff1
     pullPolicy: IfNotPresent
 
   auth:
