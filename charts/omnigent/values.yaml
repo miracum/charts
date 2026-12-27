@@ -5,7 +5,7 @@ replicaCount: 1
 image:
   registry: ghcr.io
   repository: miracum/util-images/omnigent-server
-  tag: v1.1.5@sha256:47734fe478f2caffed2b5ff3d8fa06d9bd54420c09c7ae3a9a3f38e1b87459bf
+  tag: v1.1.6@sha256:cfcf868f4723df1026a5c6561c5fea0171162fed28aee27a36359e45b0936368
   pullPolicy: IfNotPresent
 
 # -- image pull secrets used by the server pod
