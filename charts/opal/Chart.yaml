@@ -22,9 +22,9 @@ dependencies:
     repository: oci://ghcr.io/miracum/charts
     version: 0.2.0
 kubeVersion: ">= 1.23.0-0"
-version: 0.5.2
+version: 0.5.3
 # renovate: datasource=docker depName=docker.io/obiba/opal
-appVersion: "6.3.2"
+appVersion: "6.3.3"
 annotations:
   artifacthub.io/license: Apache-2.0
   artifacthub.io/containsSecurityUpdates: "false"
@@ -38,4 +38,4 @@ annotations:
     # When using the list of objects option the valid supported kinds are
     # added, changed, deprecated, removed, fixed and security.
     - kind: changed
-      description: "Updated docker.io/obiba/opal digest to sha256:e1619aa842367933c712cd5064603db762f67be066d70ab3968761d65affbff1"
+      description: "Updated docker.io/obiba/opal to 6.3.3"
