@@ -222,7 +222,7 @@ initJob:
     image:
       registry: ghcr.io
       repository: miracum/ig-build-tools
-      tag: v2.6.2@sha256:7096c62cdb2b2e560a0b2b2c30e55aaea9858ef74ac7a0062768a8d36681336e
+      tag: v2.6.4@sha256:9097d098bb6b7f58f11da8b12b6766943cc195594ae3f21b08a55d07ad4dad22
   # @ignored
   curl:
     image:
