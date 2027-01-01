@@ -1,9 +1,9 @@
 dependencies:
 - name: postgres
   repository: oci://registry-1.docker.io/cloudpirates
-  version: 0.24.0
+  version: 0.24.3
 - name: common
   repository: oci://ghcr.io/miracum/charts
   version: 0.2.0
-digest: sha256:db4a6aa9f08e302d29d3f7f23de8d50e21ead21e6b4873d4a5b5fff83e9d9039
-generated: "2026-12-13T13:04:45.615450112Z"
+digest: sha256:f0d6d2db3a46c4dd368a8659d09e2cebe1fa1712ea8a1acb4d6c6547a1a9a606
+generated: "2027-01-01T01:47:40.608312308Z"
