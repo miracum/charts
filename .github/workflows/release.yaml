@@ -15,7 +15,7 @@ jobs:
   release:
     name: Release Charts
     runs-on: ubuntu-26.04
-    container: ghcr.io/chgl/kube-powertools:v2.7.11@sha256:dfa2a74096a088d06c5690f313482adaecae52b35b87fc68b745f932f30bdd9b
+    container: ghcr.io/chgl/kube-powertools:v2.7.12@sha256:0a40bd7c910bc1fcff306fe696c308796337132240a5e11ea5c7d9fffed8fa7a
     permissions:
       contents: write
       packages: write
@@ -96,7 +96,7 @@ jobs:
   update-kubescape-reports:
     name: Update Kubescape Reports
     runs-on: ubuntu-26.04
-    container: ghcr.io/chgl/kube-powertools:v2.7.11@sha256:dfa2a74096a088d06c5690f313482adaecae52b35b87fc68b745f932f30bdd9b
+    container: ghcr.io/chgl/kube-powertools:v2.7.12@sha256:0a40bd7c910bc1fcff306fe696c308796337132240a5e11ea5c7d9fffed8fa7a
     permissions:
       contents: write
     needs:
